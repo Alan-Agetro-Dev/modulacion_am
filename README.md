@@ -96,7 +96,6 @@ La implementación realizada permitió comprender el funcionamiento de la modula
 
 Alan Humberto Ortega Aguayo
 
-Universidad Virtual del Estado de Guanajuato (UVEG)
 
 Materia: Señales y Sistemas
 
